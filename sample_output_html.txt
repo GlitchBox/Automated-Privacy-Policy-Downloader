@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=2N_sDSC0" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=txqj7nKC" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay":"on","unmuteOverlay":"hidden","showSwfDownload":true};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/ruffle/ruffle.js"></script>
+<script type="text/javascript">
+    __wm.init("http://web.archive.org/web");
+  __wm.wombat("https://o16iapps.com/ovulation/privacy/","20250416205448","http://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1744836888");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="http://web.archive.org/web/20250416205448js_/https://www.googletagmanager.com/gtag/js?id=G-6JZ3ZQ212J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-6JZ3ZQ212J');
+    </script>    
+    
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <link rel="stylesheet" href="/web/20250416205448cs_/https://o16iapps.com/assets/style.css">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Ovulation Privacy Policy | o16i Apps</title>
+<meta name="generator" content="Jekyll v3.10.0"/>
+<meta property="og:title" content="Ovulation Privacy Policy"/>
+<meta property="og:locale" content="en_US"/>
+<meta name="description" content="o16i Apps"/>
+<meta property="og:description" content="o16i Apps"/>
+<link rel="canonical" href="http://web.archive.org/web/20250416205448/https://o16iapps.com/ovulation/privacy/"/>
+<meta property="og:url" content="http://web.archive.org/web/20250416205448/https://o16iapps.com/ovulation/privacy/"/>
+<meta property="og:site_name" content="o16i Apps"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary"/>
+<meta property="twitter:title" content="Ovulation Privacy Policy"/>
+<script type="application/ld+json">
+{"@context":"http://web.archive.org/web/20250416205448/https://schema.org","@type":"WebPage","description":"o16i Apps","headline":"Ovulation Privacy Policy","url":"http://web.archive.org/web/20250416205448/https://o16iapps.com/ovulation/privacy/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/web/20250416205448cs_/https://o16iapps.com/assets/css/style.css?v=a0398fd6eaf0212aaed2f7c0748c3e4cb82e86b3">
+    <!--[if lt IE 9]>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+
+      </header>
+      <section>
+
+      <h1 id="privacy-policy">PRIVACY POLICY</h1>
+<h3 id="ovulation">Ovulation</h3>
+<p><em>[Last Amended: December 19, 2023]</em></p>
+
+<p>This Privacy Policy (“<strong>Privacy Policy</strong>”), is an integral part of our <a href="/web/20250416205448/https://o16iapps.com/ovulation/terms">End User License Agreement</a> (“EULA”), and governs the processing and transfer of personal data collected or processed by using or accessing Ovulation mobile application (“<strong>we</strong>”, “<strong>us</strong>” or “<strong>our</strong>”) or our services, all as detailed in the applicable EULA (respectively the “<strong>App</strong>” and “<strong>Service</strong>”).</p>
+
+<p>Any capitalized terms not defined herein shall have the meaning ascribed to them in the EULA.</p>
+
+<p>This Privacy Policy explains what data we may collect from you, how such data may be used or shared with others, how we safeguard it and how you may exercise your rights related to your Personal Data
+(as defined below), among others, and where applicable, as required according to the EU General Data Protection Regulation (“<strong>GDPR</strong>”),the Brazilian General Data Protection Law
+(as amended by Law No. 13,853/2019) (“<strong>LGPD</strong>”),  the California Consumer Privacy Act (“<strong>CCPA</strong>”) and other US states as further detailed below.</p>
+
+<p>If you have any questions regarding this Privacy Policy or our data practices, you are welcome to contact us at: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a></p>
+
+<p>This Privacy Policy explains our data collection practices that are applicable to any users of our App or our Services (“<strong>you</strong>” or “<strong>your</strong>”).</p>
+
+<h1 id="table-of-contents"><strong>Table of Contents</strong></h1>
+<p><a href="#_toc139185103"><strong>I.</strong>	<strong>PRIVACY NOTICE</strong></a></p>
+
+<p><a href="#_toc139185104"><strong>A.</strong>	<strong>POLICY AMENDMENTS:</strong> </a></p>
+
+<p><a href="#_toc139185105"><strong>B.</strong>	<strong>CONTACT INFORMATION AND DATA CONTROLLER INFORMATION:</strong> </a></p>
+
+<p><a href="#_toc139185106"><strong>C.</strong>	<strong>DATA SETS WE COLLECT AND FOR WHAT PURPOSE:</strong> </a></p>
+
+<p><a href="#_toc139185107"><strong>D.</strong>	<strong>HOW WE COLLECT YOUR INFORMATION:</strong> </a></p>
+
+<p><a href="#_toc139185108"><strong>E.</strong>	<strong>SDK &amp; TRACKING TECHNOLOGIES:</strong> </a></p>
+
+<p><a href="#_toc139185109"><strong>F.</strong>	<strong>DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH:</strong> </a></p>
+
+<p><a href="#_toc139185110"><strong>G.</strong>	<strong>DATA RETENTION:</strong> </a></p>
+
+<p><a href="#_toc139185111"><strong>H.</strong>	<strong>SECURITY MEASURES:</strong> </a></p>
+
+<p><a href="#_toc139185112"><strong>I.</strong>	<strong>INTERNATIONAL DATA TRANSFER:</strong> </a></p>
+
+<p><a href="#_toc139185113"><strong>J.</strong>	<strong>USER RIGHTS</strong></a></p>
+
+<p><a href="#_toc139185114"><strong>K.</strong>	<strong>OPT OUT OPTIONS</strong></a></p>
+
+<p><a href="#_toc139185115"><strong>L.</strong>	<strong>ELIGIBILITY AND CHILDREN PRIVACY:</strong> </a></p>
+
+<p><a href="#_toc139185116"><strong>II.</strong>	<strong>JURISDICTION-SPECIFIC NOTICES:</strong> </a></p>
+
+<p><a href="#_toc139185117"><strong>A.</strong>	<strong>ADDITIONAL NOTICE TO CALIFORNIA RESIDENTS</strong></a></p>
+
+<p><a href="#_toc139185118"><strong>B.</strong>	<strong>ADDITIONAL NOTICE TO COLORADO RESIDENTS</strong></a></p>
+
+<p><a href="#_toc139185119"><strong>1.</strong>	<strong>YOUR RIGHTS UNDER CPA:</strong> </a></p>
+
+<p><a href="#_toc139185120"><strong>2.</strong>	<strong>HOW TO SUBMIT A REQUEST UNDER CPA?</strong></a></p>
+
+<p><a href="#_toc139185121"><strong>C.</strong>	<strong>ADDITIONAL NOTICE TO VIRGINIA RESIDENTS</strong></a></p>
+
+<p><a href="#_toc139185122"><strong>1.</strong>	<strong>HOW TO SUBMIT A REQUEST UNDER VCDPA?</strong></a></p>
+
+<p><a href="#_toc139185123"><strong>D.</strong>	<strong>ADDITIONAL NOTICE TO CONNECTICUT RESIDENTS</strong></a></p>
+
+<p><a href="#_toc139185124"><strong>1.</strong>	<strong>HOW TO SUBMIT A REQUEST UNDER CDPA?</strong></a></p>
+
+<p><a href="#_toc139185125"><strong>E.</strong>	<strong>ADDITIONAL NOTICE TO UTAH RESIDENTS (effective January 2024)</strong></a></p>
+
+<p><a href="#_toc139185126"><strong>F.</strong>	<strong>NOTICE TO NEVADA RESIDENTS</strong></a></p>
+
+<p>#</p>
+<h1 id="iprivacy-notice">I.<a name="_toc139185007"></a><a name="_toc139185103"></a><strong>PRIVACY NOTICE</strong></h1>
+<h2 id="apolicy-amendments">A.<a name="_toc139185008"></a><a name="_toc139185104"></a><strong>POLICY AMENDMENTS:</strong></h2>
+<p>We reserve the right to amend this Policy from time to time, at our sole discretion. The most recent version of the Policy will always be posted on the website. The updated date of the Policy will be reflected in the “Last Modified” heading. We will provide notice to you if these changes are material, and, where required by applicable law, we will obtain your consent. Any amendments to the Policy will become effective within 30-days upon the display of the modified Policy.
+We recommend you review this Policy periodically to ensure that you understand our most updated privacy practices.</p>
+
+<h2 id="bcontact-information-and-data-controller-information">B.<a name="_toc139185009"></a><a name="_toc139185105"></a><strong>CONTACT INFORMATION AND DATA CONTROLLER INFORMATION:</strong></h2>
+<p> The company incorporated under the laws of Israel, and it is the controller of your Personal Data.</p>
+
+<p>You may contact us and our DPO as follows:</p>
+<ul>
+  <li><a name="_heading=h.1fob9te"></a><strong>By email: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a></strong></li>
+  <li><strong>By Mail:</strong> 18/7 Yechezkel, Tel Aviv 6259524, IL</li>
+</ul>
+
+<p><strong><em>Representative for data subjects in the EU and UK Contact Information:</em></strong></p>
+
+<p>We value your privacy and your rights as a data subject and have therefore appointed Prighter Group with its local partners as our privacy representative and your point of contact. Prighter gives you an easy way to exercise your privacy-related rights (e.g., requests to access or erase personal data). To get in touch with our representative, or to exercise your data subject rights, please reach out to us at: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a>, and we will promptly provide you with the necessary details to contact Prighter directly.</p>
+
+<h2 id="c-data-sets-we-collect-and-for-what-purpose">C. <a name="ole_link51"></a><a name="ole_link52"></a><a name="ole_link57"></a><a name="_toc139185010"></a><a name="_toc139185106"></a><a name="_ref139185451"></a><a name="_ref139185565"></a><a name="_ref139185621"></a><a name="_ref139185721"></a><a name="_ref139185805"></a><a name="data_collection"></a><strong>DATA SETS WE COLLECT AND FOR WHAT PURPOSE:</strong></h2>
+<p>You can find here information regarding the purposes for which we process your personal data as well as our lawful basis for processing, the definition of “personal” and “non-personal” data, and how it is technically processed.</p>
+
+<p><strong><em>Non-Personal Data</em></strong></p>
+
+<p>During your interaction with our website and Services, we may collect aggregated, non-personal non-identifiable information, which may be made available or gathered via your access to and use of the Services (“<strong>Non-Personal Data</strong> “). We are not aware of the identity of the user from which the Non-Personal Data is collected. The Non-Personal Data being collected may include your aggregated usage information and technical information transmitted by your device, such as: the type of browser or device you use, language preference, time and date stamp, country location, etc.</p>
+
+<p><strong><em>Personal Data</em></strong></p>
+
+<p><a name="ole_link60"></a><a name="ole_link61"></a>We may also collect from you, directly or indirectly, during your access or interaction with the website or Services, individually identifiable information, namely information that identifies an individual or may, with reasonable effort, be used to identify an individual (“<strong>Personal Data</strong>”). The types of Personal Data that we collect as well as the purpose for processing and the lawfulness are specified in the table below.</p>
+
+<p>We do not knowingly collect or process any Personal Data constituting or revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, genetic data, biometric data, data concerning a person’s health or data concerning a person’s sex life or sexual orientation (“<strong>Special Categories of Personal Data</strong>”).</p>
+
+<p>The table below details the processing of <strong>Personal Data</strong>, the purpose, lawful basis, and processing operations:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>DATA SET</strong></th>
+      <th><strong>PURPOSE AND OPERATIONS</strong></th>
+      <th><strong>LAWFUL BASIS</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a name="_hlk139203784"></a><strong>Registration Information:</strong><br/>If you are required to register and create an account through our App, we will collect the Personal Data that you are required to provide us during the registry process, such as your full name and email address.<br/>Further, during the registration process you will be supplied with username and password for your account, at which time you thereby represent and warrant that you are responsible for maintaining the confidentiality of your details and password. You represent and warrant that you will not provide us with inaccurate, misleading or false information.</td>
+      <td>This information will be processed for the purpose of performing our contract with you, to set up your account with us and enable you to use our Services.<br/>In addition, we may process your Personal Data for our legitimate interests, for example, to send you marketing and promotional messages and offers related to our Services. You are able to unsubscribe from receiving such correspondence from us by contacting us at: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a><br/>Please note that if you choose to unsubscribe from direct marketing, we may still retain your contact details and send you relevant service-related information such as invoices and subscription rates.</td>
+      <td>The registration information is processed to perform our contract with you and the direct marketing is subject to our legitimate interest.</td>
+    </tr>
+    <tr>
+      <td><strong>Contact Information:</strong><br/>If you voluntarily contact us, you may be required to provide us with certain information such as your name, job title, company name, email address (“<strong>Contact Information</strong>”) and any additional information you decide to share with us.</td>
+      <td>We will use this data to respond to your inquiry. <br/><br/><strong><em>Members Club Registration:</em></strong><br/>If you choose to register to our Members Club, we will you your Contact Information in order to send you Offers and marketing materials.</td>
+      <td>We process such Contact Information subject to our legitimate interest.<br/><br/>We may keep such correspondence if we are legally required to.</td>
+    </tr>
+    <tr>
+      <td><strong>GPS Location Information:</strong><br/>Certain features may require access to your GPS location permissions.<br/>In addition, in certain features we will use your “Access Fine Location” permission in the background while you are using the App so that we are able to locate the wifi networks and connection to provide the Services.</td>
+      <td>This information will be processed for the purpose of providing the Services.<br/>In addition, we will use your Fine Access Location in order to offer you different WIFI networks depend on your location.<br/>Please note that this information can run in the background of your mobile device, and show you an applicable list of WIFI networks. You may choose to block your background location through your device setting.<br/><br/>Further we wish to clarify that we do not store any GPS Location Information on our servers and any processing activity shall be done solely on your device.</td>
+      <td>We will process this data solely upon your active explicit consent though in-app notifications.</td>
+    </tr>
+    <tr>
+      <td><strong>Push Notifications:</strong><br/>We may store Firebase Cloud Messages token. If you wish to stop getting push notifications, you may do so simply by disabling push notifications on your device’s settings or uninstall the app.</td>
+      <td>This information will be processed to allow us to send push notifications to users from our server.</td>
+      <td>As the token is Non-Personal Data it does not require a lawful basis.</td>
+    </tr>
+    <tr>
+      <td><strong>In-App Payment Information:</strong><br/>When you make a payment through our App and offered Services, all payments are in-app payments and are subject to the applicable App Store terms and privacy policy.<br/><a href="http://web.archive.org/web/20250416205448/https://policies.google.com/terms">Google Terms of Service</a><br/><a href="http://web.archive.org/web/20250416205448/https://policies.google.com/privacy">Google Privacy Policy</a><br/><a href="http://web.archive.org/web/20250416205448/https://store.apple.com/Catalog/uk_inst/Images/salespolicies_individual.html">App Store Terms of Use</a><br/><a href="http://web.archive.org/web/20250416205448/https://www.apple.com/legal/privacy/en-ww/">App Store Privacy Policy</a></td>
+      <td>We use in app payment processors; the registration and payment information are solely processed by the applicable app store provider. We do not store nor process any Personal Data when you process the payment.<br/>We receive an order number which is connected to a user ID which was generated when installing the app (non identifiable).</td>
+      <td>The Payment Information is processed to perform our contract with you to provide you our Services..</td>
+    </tr>
+    <tr>
+      <td><strong>Log Data and Unique Identifiers:</strong><br/>In case of an error in the App we collect data and information (through third-party service providers) such as “Log Data” or “Crash Data”. This data may include information such as your device Internet Protocol (“<strong>IP</strong>”) address, device name, operating system version, the configuration of the App when utilizing our Service, the time and date of your use of the Service, and other statistics.</td>
+      <td>In most cases, this data will not include Personal Data, however we treat this information as Personal Data as we may be able to reasonably identify you.</td>
+      <td>We process this data set for our legitimate Interest of protecting our App and Services and optimizing the App and Services.</td>
+    </tr>
+    <tr>
+      <td><strong>List of Installed App:</strong><br/>When you install our App, we may collect information from your device, that may include a list of your installed Apps.<br/>This data may contain identity information and therefore we treat it as Personal Data.</td>
+      <td>We use this data in order to maintain, support, improve, protect and manage our App and Services.</td>
+      <td>We will base the processing of this data set on your consent <a name="ole_link1"></a>through the organic in-app permissions</td>
+    </tr>
+    <tr>
+      <td><strong>Profiling Data:</strong><br/>When you use our App we may display advertisements, our partners, the advertisers may place an SDK (as detailed below) and collect certain data on you for the purpose of displaying advertisement.<br/>If you wish to prevent the display of advertisements or other identifiers for interest-based advertising, you may change your device settings to reset such advertisement or opt-out of such advertising (typically, this is available under the “Privacy” or “Ads” section in your device settings).<br/>Please note that if you reset your advertising settings or opt-out of interest based advertising, you may still see advertisements in our App, but those ads will not be targeted for you. Please note that such actions may result in a less enjoyable user experience.</td>
+      <td>Our partners will process this data to manage and deliver advertisements more effectively and personally, including contextual, behavioral and interests-based advertising based on your activity, preferences or other data available to us or to our business partners and advertisers, including for re-targeting purposes.</td>
+      <td>We process this information based on your consent as required under your jurisdiction provided through our cookie manager or similar technologies.</td>
+    </tr>
+    <tr>
+      <td><strong>Photos and Videos:</strong><br/>if you use our designated feature in the applicable App in order to provide you with our Services, we will ask you to provide us with photos, images or videos of you (collectively “Content”) for editing purposes and to create animations.While we cannot prevent you from doing so, we still do not use Personal Data from photos for purposes other than providing our Service.</td>
+      <td>We process such data to provide you with the Services and to enable the editing and animation function that you requested.<br/>For example, if you wish to receive altered photographs with animations of Emoji, we will use the original photograph you provided us.<br/>We keep the original photo and the animation for as long as you use the Services.<br/>Further we wish to clarify that we do not store any of your photos and videos on our servers and any processing activity shall be done solely on your device.</td>
+      <td><a name="ole_link18"></a>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+    <tr>
+      <td><strong>Microphone and audio:</strong><br/>As part of our dialer feature which is provided to certain Apps of ours, you will be required to provide us permissions to your Microphone.</td>
+      <td>We use those permissions to provide you with our dialer. The microphone permission needs to be affirmatively enabled through in-app permission or the mobile settings. You may disable the permissions at any time, but depending on the permission you disable, a feature or all features may not function properly. We will process the audio and use the microphone solely for providing you the dialer feature and we will not store any of your audio.<br/>Further, we wish to clarify that we do not store any audio file or any information which may be accessed through the microphones and audio permissions on our servers and any processing activity shall be done solely on your device.</td>
+      <td>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+    <tr>
+      <td><a name="_hlk139181331"></a><strong>Call log and Contacts</strong>:<br/><a name="ole_link16"></a>As part of our dialer feature which is provided to certain Apps of ours, you will be required to provide us permissions to your call log and contacts.</td>
+      <td><a name="ole_link19"></a>We use those permissions to provide you with our dialer and to identify your caller based on your contact list. The Call log and contacts permissions need to be affirmatively enabled through in-app permission or the mobile settings. You may disable the permissions at any time, but depending on the permission you disable, a feature or all features may not function properly.<br/>Further, we wish to clarify that we do not store any of your contacts or call log on our servers and any processing activity shall be done solely on your device.</td>
+      <td>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+    <tr>
+      <td><strong>Bluetooth and Network:</strong><br/>We may collect through your Bluetooth and network permissions list of devices and networks your device “see” and connection history of your device</td>
+      <td>We use those permissions to provide you with our Services. <a name="ole_link21"></a>The permission needs to be affirmatively enabled through in-app permission or the mobile settings. You may disable the permissions at any time, but depending on the permission you disable, a feature or all features may not function properly.</td>
+      <td><a name="ole_link25"></a>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+    <tr>
+      <td><strong>Calendar:</strong><br/>Some of our Apps will provide you with new design features for your device. In order to apply those designs, we will need to access your calendar.</td>
+      <td>We will use the calendar permission in order to apply the applicable design for your device and calendar. The permission needs to be affirmatively enabled through in-app permission or the mobile settings. You may disable the permissions at any time, but depending on the permission you disable, a feature or all features may not function properly.<br/>Further, we wish to clarify that we do not store any data processed or may be accessed through the calendar permissions on our servers and any processing activity shall be done solely on your device.</td>
+      <td>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+    <tr>
+      <td><strong>Health Data:</strong><br/>Our Apps may access and process certain health related data. This data shall be solely processed on your device and we will not transmit such data to our servers or taking any action which will cause the data to leave your device</td>
+      <td>We will use this data in order to provide you with certain features and as part of the performance of our Apps<br/>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.<br/>We wish to clarify that we do not store any of your contacts or call log on our servers and any processing activity shall be done solely on your device.</td>
+      <td>We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Please note that the actual <strong>processing operation</strong> per each purpose of use and lawful basis detailed in the table above may differ. Such processing operation usually includes a set of operations made by automated means, such as collection, storage, use, disclosure by transmission, erasure, or destruction. The transfer of personal data to third-party countries, as further detailed in the Data Transfer Section, is based on the same lawful basis as stipulated in the table above.</p>
+
+<p>In addition, we may use certain Personal Data to prevent potentially prohibited or illegal activities, fraud, misappropriation, infringements, identity thefts, and any other misuse of the Services and to enforce the Terms, as well as to protect the security or integrity of our databases and the Services, and to take precautions against legal liability. Such processing is based on our legitimate interests.</p>
+
+<p>We may collect different categories of Personal Data and Non-Personal Data from you, depending on the nature of your interaction with the Services provided through the website and Platform, as detailed above. If we combine Personal Data with Non-Personal Data, the combined information will be treated as Personal Data or for as long as it remains combined.</p>
+
+<h2 id="d-how-we-collect-your-information">D. <a name="ole_link66"></a><a name="ole_link67"></a><a name="_toc139185011"></a><a name="_toc139185107"></a><strong>HOW WE COLLECT YOUR INFORMATION:</strong></h2>
+<p><a name="_hlk112591008"></a>Depending on the nature of your interaction with us, we may collect the above detailed information from you, as follows:</p>
+
+<ul>
+  <li><a name="ole_link72"></a><a name="ole_link73"></a><strong>Automatically</strong>, We process this information based on your consent provided through the organic in-app permissions in order to execute our contract with you and provide you with our services..</li>
+  <li>When you <strong>voluntarily</strong> choose to provide us with information, such as when you contact us, all as detailed in this Policy.</li>
+  <li>Provided from third-parties.</li>
+</ul>
+
+<h2 id="e-sdk--tracking-technologies">E. <a name="_toc139185012"></a><a name="_toc139185108"></a><strong>SDK &amp; TRACKING TECHNOLOGIES:</strong></h2>
+<p><a name="data_sharing"></a>Our Services and some of our Service Providers utilize “<strong>cookies</strong>” or “software development kits (“<strong>SDK</strong>”)” anonymous identifiers and other tracking technologies (collectively, “<strong>Tracking Technologies</strong>”) which help us provide and improve our Services, personalize your experience and monitor the performance of our activities and campaigns, as well as the usage of our Apps and Services as a whole.</p>
+
+<p>The specific SDK we currently use, the purpose of the SDK, their privacy policy and opt-out controls are set forth in the table below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>NAME</strong></th>
+      <th><strong>PURPOSE</strong></th>
+      <th><strong>PRIVACY AND OPT OUT</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Google Play</td>
+      <td>In-app billing</td>
+      <td>Google Play Privacy Policy: <a href="http://web.archive.org/web/20250416205448/https://play.google.com/about/privacy-security-deception">https://play.google.com/about/privacy-security-deception</a><br/><a href="http://web.archive.org/web/20250416205448/https://policies.google.com/privacy?hl=en">https://policies.google.com/privacy?hl=en</a></td>
+    </tr>
+    <tr>
+      <td>Firebase</td>
+      <td>• Remote Config- data<br/>• storage and processing location<br/>• Crashlytics- data<br/>• Cloud Messaging<br/>• data encryption<br/>• security purpose<br/>• a/b testing<br/>• in-app messaging<br/>• predictions<br/>• analytics</td>
+      <td>Firebase Privacy Policy: <a href="http://web.archive.org/web/20250416205448/https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td>
+    </tr>
+    <tr>
+      <td>Advertisers:<br/>• AdMob<br/>• AdColony<br/>• Applovin<br/>• Chocolate Platform<br/>• Facebook Audience Network<br/>• Index Exchange<br/>• Media.net<br/>• Mobfox<br/>• OpenX<br/>• PubMatic<br/>• Rubicon<br/>• Sharethrough<br/>• Yieldmo<br/><br/>And as may be updated from time to time (collectively “<strong>Advertisers</strong>”).</td>
+      <td>The Advertisers are advertising Service Providers. Their targeted advertising SDKs collect information about your browsing activity across multiple websites and online services in order to provide you with relevant advertisements on the App and Services of third parties. The information collected using these advertising SDK does not disclose your identity, and helps us analyze the effectiveness of our advertising.</td>
+      <td>• AdColony: <a href="http://web.archive.org/web/20250416205448/https://www.adcolony.com/privacy-policy/">https://www.adcolony.com/privacy-policy/</a><br/>• AdMob: <a href="http://web.archive.org/web/20250416205448/https://policies.google.com/privacy?hl=en">https://policies.google.com/privacy?hl=en</a><br/>• Applovin: <a href="http://web.archive.org/web/20250416205448/https://www.applovin.com/privacy/">https://www.applovin.com/privacy/</a><br/>• Chocolate Platform: <a href="http://web.archive.org/web/20250416205448/https://chocolateplatform.com/privacy-policy/">https://chocolateplatform.com/privacy-policy/</a><br/>• Facebook Audience Network: <a href="http://web.archive.org/web/20250416205448/https://www.facebook.com/about/privacy/">https://www.facebook.com/about/privacy/</a><br/>• Index Exchange: <a href="http://web.archive.org/web/20250416205448/https://www.indexexchange.com/privacy/">https://www.indexexchange.com/privacy/</a><br/>• Media.net: <a href="http://web.archive.org/web/20250416205448/https://www.media.net/privacy-policy/">https://www.media.net/privacy-policy/</a><br/>• Mobfox: <a href="http://web.archive.org/web/20250416205448/https://www.mobfox.com/privacy-policy/">https://www.mobfox.com/privacy-policy/</a><br/>• OpenX: <a href="http://web.archive.org/web/20250416205448/https://www.openx.com/legal/privacy-policy/">https://www.openx.com/legal/privacy-policy/</a><br/>• PubMatic: <a href="http://web.archive.org/web/20250416205448/https://pubmatic.com/legal/privacy/">https://pubmatic.com/legal/privacy/</a><br/>• Rubicon: <a href="http://web.archive.org/web/20250416205448/https://www.rubicon.com/privacy-policy/">https://www.rubicon.com/privacy-policy/</a><br/>• Sharethrough: <a href="http://web.archive.org/web/20250416205448/https://www.sharethrough.com/privacy-center">https://www.sharethrough.com/privacy-center</a><br/>• Yieldmo: <a href="http://web.archive.org/web/20250416205448/https://yieldmo.com/privacy-policy/">https://yieldmo.com/privacy-policy/</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="f--data-sharing--categories-of-recipients-we-share-personal-data-with">F.  <a name="_toc139185013"></a><a name="_toc139185109"></a><a name="_ref139185479"></a><a name="_ref139185486"></a><a name="_ref139185631"></a><a name="_ref139185731"></a><a name="_ref139185817"></a><strong>DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH:</strong></h2>
+<p>We share your data with third parties, including our partners or service providers that help us provide our Services. You can find here information about the categories of such third-party recipients.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>CATEGORY OF RECIPIENT</strong></th>
+      <th><strong>DATA THAT WILL BE SHARED</strong></th>
+      <th><strong>PURPOSE OF SHARING</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Advertisers</td>
+      <td>Online Identifiers</td>
+      <td>Display ads or content that best suit such application, as a part of our Services.</td>
+    </tr>
+    <tr>
+      <td>Service Providers</td>
+      <td>All data</td>
+      <td>We may disclose Personal Data to our service providers, contractors and third parties, including, but not limited to, our cloud and hosting provider, analytics and marketing providers, payment processors (in app payments), fraud prevention and analytic tools, tracking tools, the service providers are limited by contracts which limit their use of the data, and requires implementing security measures. The service providers process the data solely to provide the needed services. These entities are prohibited from using your Personal Data for any purposes other than providing us with requested services.</td>
+    </tr>
+    <tr>
+      <td>Any acquirer of our business</td>
+      <td>All data</td>
+      <td>We may share Personal Data, in the event of a corporate transaction (e.g., sale of a substantial part of our business, merger, consolidation or asset sale). In the event of the above, our affiliated companies or acquiring company will assume the rights and obligations as described in this Policy.</td>
+    </tr>
+    <tr>
+      <td>Governmental agencies, or authorized third parties.</td>
+      <td>Subject to law enforcement authority request.</td>
+      <td>We may disclose certain data to law enforcement, governmental agencies, or authorized third parties, in response to a verified request relating to terror acts, criminal investigations or alleged illegal activity or any other activity that may expose us, you, or any other user to legal liability, and solely to the extent necessary to comply with such purpose.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>When we share information with services providers and partners, we ensure they only have access to such information that is strictly necessary for us to provide the Services. These parties are required to secure the data they receive and to use the data for pre-agreed purposes only while ensuring compliance with all applicable data protection regulations (such service providers may use other non-personal data for their own benefit).</p>
+
+<h2 id="g-data-retention">G. <a name="_toc139185014"></a><a name="_toc139185110"></a><strong>DATA RETENTION:</strong></h2>
+<p>In general, we retain the Personal Data we collect for as long as it remains necessary for the purposes set forth above, all under the applicable regulation, or until you express your preference to optout, where applicable.</p>
+
+<p>Other circumstances in which we will retain your Personal Information for longer periods of time include: (i) where we are required to do so in accordance with legal, regulatory, tax, or accounting requirements, or (ii) for us to have an accurate record of your dealings with us in the event of any complaints or challenges, or (iii) if we reasonably believe there is a prospect of litigation relating to your Personal Data. Please note that except as required by applicable law, we will not be obligated to retain your data for any particular period, and we may delete it for any reason and at any time, without providing you with prior notice if our intention to do so.</p>
+
+<h2 id="h-security-measures">H. <a name="_toc139185015"></a><a name="_toc139185111"></a><strong>SECURITY MEASURES:</strong></h2>
+<p>We take great care in implementing physical, technical, and administrative security measures for the services that we believe comply with applicable regulation and industry standards to prevent your information from being accessed without the proper authorization, improperly used or disclosed, unlawfully destructed, or accidentally lost.</p>
+
+<p>If you feel that your privacy was not dealt with properly or was dealt with in a way that was in breach of our Privacy Policy or if you become aware of a third party’s attempt to gain unauthorized access to any of your Personal Data, please contact us at our email. We will make a reasonable effort to notify you and the appropriate authorities (if required by applicable law) if we discover a security incident related to your Personal Data.</p>
+
+<h2 id="i-international-data-transfer">I. <a name="_toc139185016"></a><a name="_toc139185112"></a><strong>INTERNATIONAL DATA TRANSFER:</strong></h2>
+<p>We use Google Cloud which are located in EU, US and Asia. Further, certain processing activities are conducted in Israel, or other countries. In the event of data transfer out of your jurisdiction, we will take appropriate measures to ensure that your Personal Data receives an adequate level of protection as required under applicable law. Further, when Personal Data collected within the EU is transferred outside the EU (and not to a recipient in a country that the European Commission has decided provides adequate protection) it shall be transferred under the provisions of the <a href="http://web.archive.org/web/20250416205448/http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32010D0087">standard contractual clauses</a> approved by the European Union. If you would like to understand more about these arrangements and your rights in connection therewith, please contact us at our email.</p>
+
+<h2 id="j-user-rights">J. <a name="_toc139185017"></a><a name="_toc139185113"></a><strong>USER RIGHTS</strong></h2>
+<p>According to data protection and privacy laws may grant you with certain rights with regards to your Personal Data, all according to your jurisdiction. The rights may include one or all of the following: (i) request to amend your Personal Data we store accessing; (ii) review and access your Personal Data that we hold; (iii) request to delete your Personal Data that we hold (as long as we do not have a legitimate reason for retaining the data); (iv) restrict or object to the process your Personal Data; (v) exercise your right of data portability (vi) contact to a supervisory authority in your jurisdiction and file a complaint; and (vii) withdraw consent (to the extent applicable). If you wish to submit a request to exercise your rights, please fill out the Data Subject Request Form (“<strong>DSR</strong>”) available <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">here</a> and send it to our email at: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a></p>
+
+<p>When you contact us and request to exercise your rights regarding your Personal Data, we will require certain information from you in order to verify your identity and locate your data and that the process of locating and deleting the data may take reasonable time and effort, as required or permitted under applicable law. Data privacy and related laws in your jurisdiction may provide you with different or additional rights related to the data we collect from you, which may also apply.</p>
+
+<p><strong>You have the right to lodge a complaint with the EU Member State supervisory authority if you are not satisfied with the way in which we handled the complaint.</strong></p>
+
+<p>For additional rights under various jurisdictions, please refer to Section ‎II “<a href="#_jurisdiction-specific_notices:">JURISDICTION-SPECIFIC NOTICES</a>” herein below.</p>
+
+<h2 id="k-opt-out-options">K. <a name="_toc139185018"></a><a name="_toc139185114"></a><a name="_ref139185594"></a><a name="_ref139185646"></a><a name="_ref139185746"></a><a name="_ref139185829"></a><a name="ole_link3"></a><a name="ole_link4"></a><a name="opt_out_options"></a><strong>OPT OUT OPTIONS</strong></h2>
+<p>Interest-Based Advertising (“<strong>IBA</strong>”): We do not sell your Personal Data. Some of our Apps may include providing you with advertisements therefor we may “share” <a name="ole_link2"></a>your Personal Data with third parties for personalized advertising purposes. If you wish to opt-out from the sharing of your personal data with third parties for the purpose of cross-contextual interest-based advertising there are many way to do so, as further detailed below. Please note that even if you opt-out you may still see personalized ads based on information other companies and ad networks have collected about you, if you have not opted out of sharing with them.</p>
+
+<p>For IBA opt out options on desktop and mobile websites, please visit:</p>
+
+<ul>
+  <li>Digital Advertising Alliance (US) <a href="http://web.archive.org/web/20250416205448/https://www.aboutads.info/choices/">https://www.aboutads.info/choices/</a></li>
+  <li>Digital Advertising Alliance (Canada) <a href="http://web.archive.org/web/20250416205448/https://youradchoices.ca/en/tools">https://youradchoices.ca/en/tools</a></li>
+  <li>Digital Advertising Alliance (EU) <a href="http://web.archive.org/web/20250416205448/https://www.youronlinechoices.com/">https://www.youronlinechoices.com/</a></li>
+  <li>Network Advertising Initiative <a href="http://web.archive.org/web/20250416205448/https://optout.networkadvertising.org/?c=1">https://optout.networkadvertising.org/?c=1</a></li>
+</ul>
+
+<p>Additional information on opt-out rights and means are available through our CCPA Privacy Notice page <a href="/web/20250416205448/https://o16iapps.com/ovulation/ccpa">link</a> and DSR form: <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">link</a>.</p>
+
+<h2 id="l-eligibility-and-children-privacy">L. <a name="_toc139185019"></a><a name="_toc139185115"></a><strong>ELIGIBILITY AND CHILDREN PRIVACY:</strong></h2>
+<p>The Services are not intended for use by children (the phrase “child” shall mean an individual that is under the age defined by applicable law, which concerning the EEA is under the age of 16, and with respect to the US, under the age of 13), and we do not knowingly process children’s information. We will discard any information we receive from a user that is considered a “child” immediately upon discovering that such a user shared information with us. Please contact us at: <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a> if you have reason to believe that a child has shared any information with us.</p>
+
+<h1 id="ii--jurisdiction-specific-notices">II.  <a name="_jurisdiction-specific_notices:"></a><a name="_toc139185020"></a><a name="_toc139185116"></a><a name="_ref139185373"></a><a name="_ref139185541"></a><strong>JURISDICTION-SPECIFIC NOTICES:</strong></h1>
+
+<h2 id="a-additional-notice-to-california-residents">A. <a name="_toc139185021"></a><a name="_toc139185117"></a><strong>ADDITIONAL NOTICE TO CALIFORNIA RESIDENTS</strong></h2>
+<p>This section applies only to California residents. Pursuant to the California Consumer Privacy Act of 2018 (“<strong>CCPA</strong>”) effective November 2020, and as amended by the CPRA, effective January 1, 2023.</p>
+
+<p>Please see the CCPA Privacy Notice: <a href="/web/20250416205448/https://o16iapps.com/ovulation/ccpa">link</a> which discloses the categories of personal information collected, purpose of processing, source, categories of recipients with whom the personal information is shared for a business purpose, whether the personal information is sole or shared, the retention period, and how to exercise your rights as a California resident.</p>
+<h2 id="b-additional-notice-to-colorado-residents">B. <a name="notice_colorado"></a><a name="_toc139185022"></a><a name="_toc139185118"></a><a name="_ref139185664"></a><a name="_ref139185771"></a><a name="_ref139185864"></a><strong>ADDITIONAL NOTICE TO COLORADO RESIDENTS</strong></h2>
+<p>Under the Colorado Privacy Act (“<strong>CPA</strong>”) if you are a resident of Colorado, acting <strong>only</strong> as an individual or household context (and <strong>not</strong> in a commercial or employment context, as a job applicant or as a beneficiary of someone acting in an employment context), your rights with respect to your personal data are described below.</p>
+
+<p>“<strong>Personal Data</strong>” as defined in the CPA means: “<em>information that is linked or reasonably linkable to an identified or identifiable individual”</em> and does <strong>not</strong> include any of the following: <em>publicly available information, de-identified or aggregated consumer, and information excluded from the CPA scope, such as: Health or medical information covered by the Health Insurance Portability and Accountability Act of 1996 (HIPPA) or 42 CFR Part 2- “Confidentiality Of Substance Use Disorder Patient Records”, Personal information covered by certain sector-specific privacy laws, including the Fair Credit Reporting Act (FRCA), the Gramm-Leach-Bliley Act (GLBA) or and the Driver’s Privacy Protection Act of 1994, Children’s Online Policy Protection Act of 1998 (COPPA), Family Educational Rights and Privacy Act of 1974, national Security Exchange Act of 1934, higher education data and employment data.</em></p>
+
+<p><strong>Sensitive Data</strong> includes <strong>(i)</strong> racial or ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life or sexual orientation; <strong>(ii)</strong> Genetic or biometric data that can be processed to uniquely identify an individual; or <strong>(iii)</strong> child data. We do not process or collect any sensitive data.</p>
+
+<p>Section ‎‎I.C “<a href="#data_collection">DATA SETS WE COLLECT AND FOR WHAT PURPOSE</a>” of the Privacy Policy, we describe our collection and processing of personal data, the categories of personal data that are collected or processed, and the purposes. Additionally, in Section ‎I.F“<a name="jurisdication_specific_notices"></a><a href="#data_sharing">DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH</a>” details the categories of third-parties the controller shares for business purposes.
+###</p>
+<h3 id="1--your-rights-under-cpa">1.  <a name="cpa_rights"></a><a name="ole_link6"></a><a name="_toc139185023"></a><a name="_toc139185119"></a><strong>YOUR RIGHTS UNDER CPA:</strong></h3>
+<p>Here in below, we will detail how consumers can exercise their rights, and appeal such decision, or if we sell the personal data, or sells the personal data for advertising and how to opt-out.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><strong>-</strong></th>
+      <th><strong>-</strong></th>
+      <th><strong>-</strong></th>
+      <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Right to Access/ Right to Know</td>
+      <td>You have the right to confirm whether and know the Personal Data we collected on you</td>
+      <td>You can exercise your right by reviewing this Privacy Policy, in case you would like to receive the Personal Data please fill in this form to receive a copy of your data: <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">link</a></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to Correction</td>
+      <td>You have the right to correct inaccuracies in your Personal Data, taking into account the nature of the Personal Data and the purposes of the processing of your Personal Data.</td>
+      <td>You can exercise this right directly through your account or by filling in this form: <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">link</a></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to Deletion</td>
+      <td>You have the right to delete the Personal Data, this right is not absolute and in certain circumstances we may deny such request. We may deny your deletion request, in full or in part, if retaining the information is necessary for us or our service provider(s) for any of the following reasons: <b>(1)</b> Complete the transaction for which we collected the Personal Data, provide a good or service that you requested, take actions reasonably anticipated within the context of our ongoing business relationship with you, fulfill the terms of a written warranty or product recall conducted in accordance with federal law, or otherwise perform our contract with you; <b>(2)</b> Detect security incidents, protect against malicious, deceptive, fraudulent, or illegal activity, or prosecute those responsible for such activities; <b>(3)</b>  Debug products to identify and repair errors that impair existing intended functionality; <b>(4)</b> Exercise free speech, ensure the right of another consumer to exercise their free speech rights, or exercise another right provided for by law; <b>(5)</b>  Comply with the law or legal obligation; <b>(6)</b> Engage in public or peer-reviewed scientific, historical, or statistical research in the public interest that adheres to all other applicable ethics and privacy laws, when the information’s deletion may likely render impossible or seriously impair the research’s achievement, if you previously provided informed consent; <b>(7)</b> Enable solely internal uses that are reasonably aligned with consumer expectations based on your relationship with us; <b>(8)</b> Make other internal and lawful uses of that information that are compatible with the context in which you provided it.<br/>We will delete or de-identify personal information not subject to one of these exceptions from our records and will direct our processors to take similar action.</td>
+      <td>If you would like to delete your Personal Data please fill in this form: <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">link</a><br/>You do not need to create an account with us to submit a request to know or delete.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to Portability</td>
+      <td>You have the right to obtain the personal data in a portable, and to the extent technically feasible, readily usable format that allows you to transmit the data to another entity without hindrance.</td>
+      <td>If you would like to receive the Personal Data please fill in this form to receive a copy of your data: <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">link</a> we will select a format to provide your Personal Data that is readily usable and should allow you to transmit the information from one entity to another entity without hindrance.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to opt out from selling Personal Data</td>
+      <td>You have the right to opt out of the sale of your Personal Data for the purposes of targeted advertising, sale to a third party for monetary gain, or for profiling in furtherance of decisions that produce legal or similarly significant effects concerning you or any other consumer. <br/>You may authorize another person acting on your behalf to opt out, including by broad technical tools, such as DAA, NAI, etc.</td>
+      <td>We does not sell your personal information, so we do not offer an opt out. We may “share” personal information with third parties for personalized advertising purposes. You may indicate your choice to opt-out of the sharing of your personal data with third parties for personalized advertising on third party sites as detailed in Section ‎I.K <a href="#opt_out_options">OPT OUT OPTIONS</a>.  <br/>To opt out from the use of cookies on our website, please click the “do not sell or share my personal information” in the footer of the website which will enable you to customize the use of cookies on our website.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to opt out from Targeted Advertising</td>
+      <td>You have the right to opt out of the sale of your Personal Data for the purposes of targeted advertising, sale to a third party for monetary gain, or for profiling in furtherance of decisions that produce legal or similarly significant effects concerning you or any other consumer. <br/>You may authorize another person acting on your behalf to opt out, including by broad technical tools, such as DAA, NAI, etc.</td>
+      <td>We does not sell your personal information, so we do not offer an opt out. We may “share” personal information with third parties for personalized advertising purposes. You may indicate your choice to opt-out of the sharing of your personal data with third parties for personalized advertising on third party sites as detailed in Section ‎I.K <a href="#opt_out_options">OPT OUT OPTIONS</a>.  <br/>To opt out from the use of cookies on our website, please click the “do not sell or share my personal information” in the footer of the website which will enable you to customize the use of cookies on our website.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to opt out from Profiling</td>
+      <td>You have the right to opt out of the sale of your Personal Data for the purposes of targeted advertising, sale to a third party for monetary gain, or for profiling in furtherance of decisions that produce legal or similarly significant effects concerning you or any other consumer. <br/>You may authorize another person acting on your behalf to opt out, including by broad technical tools, such as DAA, NAI, etc.</td>
+      <td>We do not profile you, thus we do not need to provide an opt-out.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Right to Appeal</td>
+      <td>If we decline to take action on your request, we shall so inform you without undue delay, within 45 days of receipt of your request. The notification will include a <b>justification</b> for declining to take action and instructions on <b>how you may appeal</b>.<br/>If we deny the appeal, you may contact the Colorado Attorney General using this link: <a href="http://web.archive.org/web/20250416205448/https://coag.gov/office-sections/consumer-protection/">https://coag.gov/office-sections/consumer-protection/</a>  or (720) 508-6000.</td>
+      <td>Not more than 60 days after receipt of an <b>appeal</b> we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reason for the decisions.</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Duty not to violate the existing laws against <strong>discrimination or non-discrimination</strong></td>
+      <td>Such discrimination may include denying a good or service, providing a different level or quality of service, or charging different prices.</td>
+      <td>We do not discriminate our users.</td>
+      <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="2--how-to-submit-a-request-under-cpa">2.  <a name="_toc139185024"></a><a name="_toc139185120"></a><a name="ole_link7"></a><strong>HOW TO SUBMIT A REQUEST UNDER CPA?</strong></h3>
+<p>Only you, or someone legally authorized to act on your behalf, may make a request to <strong>know</strong> or <strong>delete</strong> related to your Personal Data. If the <a href="/web/20250416205448/https://o16iapps.com/dsr/ovulation.pdf">DSR</a> is submitted by someone other than the consumer about whom information is being requested, proof of authorization (such as power of attorney or probate documents) will be required.</p>
+
+<p>We will respond to your request within 45 days after receipt of a verifiable Consumer Request and for no more than twice in a twelve-month period. We reserve the right to extend the response time by an additional 45 days when reasonably necessary and provided consumer notification of the extension is made within the first 45 days. If we refuse to take action on a request, you <strong>may appeal our decision</strong> within a reasonable period time by contacting us at <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a> and specifying you wish to appeal. Within 60 days of our receipt of your appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If the appeal is denied, you may submit a complaint as follows: Colorado AG at <a href="http://web.archive.org/web/20250416205448/https://coag.gov/file-complaint/">https://coag.gov/file-complaint/</a></p>
+
+<p>If you have an account with us, we may deliver our written response to that account or via email at our sole discretion. If you do not have an account with us, we will deliver our written response by mail or electronically, at your option. You do not need to create an account for submitting a request.</p>
+
+<p>Any disclosures we provide will only cover the 12-month period preceding our receipt of your request. The response we provide will also explain the reasons we cannot comply with a request, if applicable.</p>
+
+<h2 id="c-additional-notice-to-virginia-residents">C. <a name="_toc139185025"></a><a name="_toc139185121"></a><strong>ADDITIONAL NOTICE TO VIRGINIA RESIDENTS</strong></h2>
+<p>Under the Virginia Consumer Data Protection Act, as amended (“<strong>VCDPA</strong>”) if you are a resident of Virginia acting in an individual or household context (and <strong>not</strong> in an employment or commercial context), you have the following rights with respect to your Personal Data.</p>
+
+<p>“<strong>Personal data</strong>” means any information that is linked or reasonably linkable to an identified or identifiable natural person. “Personal data” does <strong>not</strong> include de-identified data or publicly available information. Personal Data does not include de-identified data or publicly available data, and information excluded from the scope such as: HIPAA, GBPA, non-profit entities, higher education, employment data and FCRA, Driver’s Privacy Protection Act of 1994, Family Educational Rights and Privacy Act, Farm Credit Act.</p>
+
+<p>The VCDPA requires us to disclose the Categories of data processing and the purpose of each category, as detailed in Section ‎I.C “<a href="#data_collection">DATA SETS WE COLLECT AND FOR WHAT PURPOSE</a>” of the Privacy Policy, the categories of data shared and the third parties with whom it is shared, as detailed in Section ‎I.F “<a href="#data_sharing">DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH</a>”. <a name="ole_link9"></a><a name="ole_link10"></a>Disclosure of sale of data or targeted advertising are detailed in Section ‎I.K <a href="#opt_out_options">OPT OUT OPTIONS</a> above, and in the DSR Form. Further, the table above under Section ‎II.B “<a href="#notice_colorado">ADDITIONAL NOTICE TO COLORADO RESIDENTS</a>” details the rights you have under VCDPA and how you may exercise your rights.</p>
+<h3 id="1--how-to-submit-a-request-under-vcdpa">1.  <a name="_toc139185026"></a><a name="_toc139185122"></a><a name="ole_link13"></a><a name="ole_link14"></a><strong>HOW TO SUBMIT A REQUEST UNDER VCDPA?</strong></h3>
+<p>We shall respond to your request within 45 days of receipt. We reserve the right to extend the response time by an additional 45 days when reasonably necessary and provided consumer notification of the extension is made within the first 45 days. If we refuse to take action on a request, you may appeal our decision within a reasonable period time by contacting us at <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a> and specifying you wish to appeal.  Within 60 days of our receipt of your appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If the appeal is denied, you may submit a complaint as follows: Virginia Attorney General at <a href="http://web.archive.org/web/20250416205448/https://www.oag.state.va.us/consumercomplaintform">https://www.oag.state.va.us/consumercomplaintform</a></p>
+
+<p>We shall provide information in response to your request free of charge, up to twice annually, unless requests are manifestly unfounded, excessive or repetitive. If we are unable to authenticate your request using commercially reasonable efforts, we may request additional information reasonably necessary to authenticate you and your request. If we cannot authenticate you and your request we will not be able to grant your request.</p>
+<h2 id="d-additional-notice-to-connecticut-residents">D. <a name="_toc139185027"></a><a name="_toc139185123"></a><strong>ADDITIONAL NOTICE TO CONNECTICUT RESIDENTS</strong></h2>
+<p>Under the Connecticut Data Privacy Act, Public Act. No. 22-14 (the “<a name="ole_link11"></a><a name="ole_link12"></a><strong>CDPA</strong>”) if you are a resident of Connecticut, acting in an individual or household context (and <strong>not</strong> in a commercial or employment context or as a representative of business, non-profit or governmental entity), your rights with respect to your personal data are described below.</p>
+
+<p>“<strong>Personal data</strong>” means any information that is linked or reasonably linkable to an identified or identifiable individual. It does <strong>not</strong> include de-identified data or publicly available information. If further does not include information excluded from the scope such as: HIPAA, GBPA, non-profit entities, higher education, employment data and FCRA, Driver’s Privacy Protection Act of 1994, Family Educational Rights and Privacy Act, Farm Credit Act.</p>
+
+<p>The categories of personal data processed, purpose of processing, are detailed in Section ‎I.C “<a href="#data_collection">DATA SETS WE COLLECT AND FOR WHAT PURPOSE</a>”, categories of personal data shared with third parties, categories of third parties with whom data is shared, are detailed in Section ‎I.F “<a href="#data_sharing">DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH</a>”. Disclosure of sale of data or targeted advertising are detailed in Section ‎I.K <a href="#opt_out_options">OPT OUT OPTIONS</a> above, and in the DSR Form.</p>
+
+<p><a name="ole_link20"></a>Instructions on how to exercise your rights are detailed in the table above under Section ‎II.B “<a href="#notice_colorado">ADDITIONAL NOTICE TO COLORADO RESIDENTS</a>” details the rights you have under CDPA and how you may exercise your rights.</p>
+<h3 id="1--how-to-submit-a-request-under-cdpa">1.  <a name="_toc139185028"></a><a name="_toc139185124"></a><a name="ole_link22"></a><strong>HOW TO SUBMIT A REQUEST UNDER CDPA?</strong></h3>
+<p>We shall respond to your request within 45 days of receipt. The response period may be extended once by 45 additional days when reasonably necessary, taking into account the complexity and number of requests and we inform you of such extension within the initial 45 day response period, together with the reason for the extension.</p>
+
+<p><a name="ole_link23"></a><a name="ole_link24"></a>If we decline to take action on your request, we shall so inform you without undue delay, within 45 days of receipt of your request. The notification will include a justification for declining to take action and instructions on how you may appeal. Within 60 days of our receipt of your appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If the appeal is denied, you may submit a complaint to the Connecticut Attorney General at link: <a href="http://web.archive.org/web/20250416205448/https://www.dir.ct.gov/ag/complaint/">https://www.dir.ct.gov/ag/complaint/</a> or (860) 808-5318.</p>
+
+<p>We shall provide information in response to your request free of charge, up to twice annually, unless requests are manifestly unfounded, excessive or repetitive. If we are unable to authenticate your request using commercially reasonable efforts, we may request additional information reasonably necessary to authenticate you and your request. If we cannot authenticate you and your request, we will not be able to grant your request.
+##</p>
+<h2 id="e-additional-notice-to-utah-residents-effective-january-2024">E. <a name="_toc139185029"></a><a name="_toc139185125"></a><strong>ADDITIONAL NOTICE TO UTAH RESIDENTS (effective January 2024)</strong></h2>
+<p>Under the Utah Consumer Privacy Act (the “<strong>UCPA</strong>”) if you are a resident of Utah, acting in an individual or household context (and <strong>not</strong> in a commercial or employment context) your rights with respect to your personal data are described below. “<strong>Personal Data</strong>” refers that is linked or reasonably linkable to an identifiable individual, and does not include de-identified data and publicly available data.</p>
+
+<p>The categories of personal data processed, purpose of processing, are detailed in Section ‎I.C “<a href="#data_collection">DATA SETS WE COLLECT AND FOR WHAT PURPOSE</a>”, categories of personal data shared with third parties, categories of third parties with whom data is shared, are detailed in Section ‎I.F “<a href="#data_sharing">DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH</a>”. Disclosure of sale of data or targeted advertising are detailed in Section ‎I.K <a href="#opt_out_options">OPT OUT OPTIONS</a> above, and in the DSR Form.</p>
+
+<p>Further, the table above under Section ‎II.B “<a href="#notice_colorado">ADDITIONAL NOTICE TO COLORADO RESIDENTS</a>” details the rights you have under CDPA and how you may exercise your rights.</p>
+<h2 id="f-notice-to-nevada-residents">F. <a name="_toc139185030"></a><a name="_toc139185126"></a><strong>NOTICE TO NEVADA RESIDENTS</strong></h2>
+<p>Nevada law allows Nevada residents to opt out of the sale of certain types of personal information. Subject to several exceptions, Nevada law defines “sale” to mean the exchange of certain types of personal information for monetary consideration to another person. We currently do not sell personal information as defined in the Nevada law. However, if you are a Nevada resident, you still may submit a verified request to opt out of sales and will record your instructions and incorporate them in the future if our policy changes. You may send opt-out requests to <a href="http://web.archive.org/web/20250416205448/mailto:support.ovulation@o16iapps.com">support.ovulation@o16iapps.com</a>.</p>
+
+      <br/>
+      <br/>
+      <p>
+      <a href="privacy" target="_blank">Privacy Policy</a><br/>
+      <a href="terms" target="_blank">End User License Agreement</a><br/>
+      <a href="ccpa" target="_blank">CCPA Privacy Notice</a><br/>
+      <a href="copyrights" target="_blank">Copyrights Policy</a>
+      </p>
+
+      </section>
+      <footer>
+        <p>Copyright ©2023, All Rights Reserved.</p>
+      </footer>
+    </div>
+    <script src="/web/20250416205448js_/https://o16iapps.com/assets/js/scale.fix.js"></script>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 20:54:48 Apr 16, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:39:35 Mar 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.45
+  exclusion.robots: 0.041
+  exclusion.robots.policy: 0.033
+  esindex: 0.007
+  cdx.remote: 55.971
+  LoadShardBlock: 82.597 (3)
+  PetaboxLoader3.datanode: 77.35 (5)
+  PetaboxLoader3.resolve: 96.577 (2)
+  load_resource: 237.587
+  loaddict: 156.863
+-->
